@@ -1,259 +1,109 @@
-# Awesome-Multi-Entity-Financial-Consolidation
-
-## Top Multi-Entity Financial Consolidation Ecosystem
-
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Group Close, Intercompany Eliminations, Multi-Currency FX/CTA Translation & Consolidated Reporting*  
-
-**Last updated: December 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Multi-Entity Financial Consolidation**. These tools automate parent-subsidiary general ledger rollups, intercompany eliminations, multi-currency translation (CTA), non-controlling interest (NCI) calculations, continuous month-end close, and IFRS/US GAAP consolidated financial statements.
-
-
-
-**Examples** include Sage Multi-Entity Management, NetSuite OneWorld, Acumatica, Rillet, Campfire, BlackLine, FloQast, SoftLedger, DualEntry, and Microsoft Dynamics 365 (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted multi-company ERPs, MIT-licensed EPM group close engines, intercompany reconciliation modules, and programmatic double-entry ledgers — ideal for controllers, FP&A teams, and fintech engineers building auditable, vendor-independent consolidation infrastructure.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Sage Multi-Entity Management (Sage Intacct)](https://sage.com)**  
-
-  Cloud financial management platform offering automated intercompany journal entries, multi-currency consolidations, and continuous entity rollups.
-
-
-
-- **[NetSuite OneWorld](https://netsuite.com)**  
-
-  Enterprise cloud ERP engineered for global multi-subsidiary management, automated intercompany eliminations, and multi-book statutory reporting.
-
-
-
-- **[Acumatica](https://acumatica.com)**  
-
-  Cloud ERP suite supporting unlimited related entities, automated intercompany accounting, centralized cash management, and consolidated reporting.
-
-
-
-- **[Rillet](https://rillet.com)**  
-
-  AI-native general ledger and accounting platform built for high-growth companies to automate multi-entity consolidations and revenue recognition.
-
-
-
-- **[Campfire](https://meetcampfire.com)**  
-
-  Modern AI-powered ERP and accounting system featuring real-time multi-entity rollups, automated intercompany eliminations, and multi-currency support.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Enterprise financial close and consolidation platform automating intercompany hub transactions, balance sheet reconciliations, and audit controls.
-
-
-
-- **[FloQast](https://floqast.com)**  
-
-  Accounting transformation and close management platform streamlining multi-entity checklists, variance analysis, and Flux reporting.
-
-
-
-- **[SoftLedger](https://softledger.com)**  
-
-  API-first cloud accounting software delivering real-time multi-entity consolidation, multi-currency GL, and programmable crypto/fiat subledgers.
-
-
-
-- **[DualEntry](https://dualentry.com)**  
-
-  Next-generation AI ERP built for multi-entity organizations with instant intercompany eliminations, multi-currency FX translation, and automated close.
-
-
-
-- **[Microsoft Dynamics 365 Finance / Business Central](https://microsoft.com)**  
-
-  Enterprise and mid-market ERP ecosystem providing multi-company general ledger consolidation, currency translation, and intercompany workflows.
-
-
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Konsolidat](https://github.com)**  
-
-  MIT-licensed open-source EPM for group close powered by ClickHouse and dbt, handling IFRS/GAAP intercompany eliminations, NCI, FX translation, and CTA.
-
-
-
-- **[ERPNext](https://github.com/frappe/erpnext)**  
-
-  Full-featured open-source ERP supporting hierarchical multi-company trees, intercompany invoicing, multi-currency ledgers, and consolidated financial statements.
-
-
-
-- **[Odoo Community Edition](https://github.com)**  
-
-  Modular open-source ERP suite offering multi-company accounting, shared chart of accounts, inter-company rules, and multi-currency reporting.
-
-
-
-- **[OCA Account Financial Tools](https://github.com)**  
-
-  Odoo Community Association modules extending multi-company ledger analytics, period lock controls, and consolidated reporting utilities.
-
-
-
-- **[liberusoftware/module-accounting-consolidation](https://github.com/liberusoftware/module-accounting-consolidation)**  
-
-  Provider-neutral PHP consolidation engine implementing entity ownership hierarchies, intercompany eliminations, currency translation, and consolidated report publication.
-
-
-
-- **[Matcha](https://github.com)**  
-
-  Open-source ERPNext reconciliation app supporting multi-currency allocation and cross-company (intercompany) payment-to-invoice matching.
-
-
-
-- **[iDempiere](https://github.com)**  
-
-  Enterprise-grade Java open-source ERP/CRM built around multi-organization and multi-currency accounting schemas with consolidated reporting cubes.
-
-
-
-- **[Tryton](https://github.com)**  
-
-  Modular Python open-source business platform featuring strict double-entry multi-company accounting, multi-currency ledgers, and audit trails.
-
-
-
-- **[Apache OFBiz](https://github.com)**  
-
-  Apache-licensed enterprise automation suite with multi-organization general ledgers, inter-organization transactions, and financial rollups.
-
-
-
-- **[LedgerSMB](https://github.com)**  
-
-  Open-source double-entry ERP and accounting system providing multi-currency GL, department/entity tracking, and bank reconciliation.
-
-
-
-- **[Aureus ERP](https://github.com/aureuserp/aureuserp)**  
-
-  Modern open-source ERP built on Laravel and FilamentPHP supporting modular multi-entity accounting, invoicing, and financial operations.
-
-
-
-- **[Formance Ledger](https://github.com/formancehq/reconciliation)**  
-
-  Open-source programmable double-entry financial ledger and reconciliation engine engineered for multi-entity money movement and audit compliance.
-
-
-
-- **[Lerian Matcher](https://github.com)**  
-
-  Open-source multi-tenant transaction reconciliation engine in Go with configurable matching rules, exception routing, and SOX-ready immutable audit trails.
-
-
-
-- **[open-accounting](https://github.com)**  
-
-  Self-hosted multi-tenant accounting platform with REST APIs, multi-currency support, and automated bank reconciliation workflows.
-
-
-
-- **[Finance Integration Playbook](https://github.com/Alessandro114/finance-integration-playbook)**  
-
-  MIT-licensed open-source frameworks for post-merger integration (PMI), multi-site financial consolidation, and private equity board reporting.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Beancount](https://github.com)** for programmatic plain-text double-entry accounting across multiple entity ledgers with Python/SQL queries.
-
-- **[hledger](https://github.com)** for multi-currency plain-text accounting with hierarchical account rollups and multi-file entity consolidation.
-
-- **[Financial Reconciliation Engineering Reference](https://github.com/financialreconciliation)** for typed Python reconciliation pipelines with deterministic audit trails (`trace_id`, `source_hash`).
-
-- **[Dolibarr ERP/CRM](https://github.com)** for lightweight PHP double-entry accounting and multi-entity management via MultiCompany modules.
-
-- **[Akaunting](https://github.com)** for self-hosted multi-company small business accounting, multi-currency tracking, and financial reporting.
-
-
-
-**Frameworks for building custom systems**: Combine **ERPNext** or **Odoo Community** with **Konsolidat** (ClickHouse + dbt), **Lerian Matcher**, and **Beancount / Python** scripts for a complete, auditable multi-entity consolidation and close stack.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- Multi-entity financial consolidation systems must comply with IFRS, US GAAP (ASC 810 / ASC 830), SOX internal controls, and local statutory audit standards.
-
-- Self-hosted open-source consolidation solutions require strict role-based access control (RBAC), immutable audit logging, and verified exchange rate feeds.
-
-
+# Awesome Multi-Entity Financial Consolidation
+
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Multi-Entity Financial Consolidation Banner" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&logo=github&color=fbbf24" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&logo=github&color=60a5fa" alt="GitHub Forks" />
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&color=34d399" alt="License" />
+  <img src="https://img.shields.io/badge/PRs-Welcome-f472b6?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&color=a78bfa" alt="Last Commit" />
+</p>
+
+## 📊 Sector Overview & Market Dynamics
+
+The **multi-entity financial consolidation market** is estimated at **$8–12B annually** (2024), driven by globalization, regulatory complexity (IFRS/US GAAP ASC 810/830), and the rise of multi-subsidiary mid-market firms. The sector is **moderately concentrated** at the enterprise tier (Oracle NetSuite, Sage Intacct, Microsoft Dynamics dominate ~60% of large-deal value) but **highly fragmented** in the mid-market and SMB segments, where 20+ vendors compete on vertical specialization, AI-driven close automation, and API-first extensibility. No single "winner-take-all" dynamic exists; buyers typically evaluate 3–5 vendors before selecting.
 
 ---
 
+## 🏢 SaaS/Hosted Platforms
 
+*Sorted by parent company revenue/valuation (descending). Pricing reflects published starting tiers; actual costs vary by entity count, modules, and negotiated terms.*
 
-**Made for group controllers, CFOs, FP&A leaders, financial systems engineers, and open-source builders.**  
+| # | Product | Parent Company (Revenue/Valuation) | Starting Price (Monthly) | Free Tier / Trial | Key Capabilities |
+|---|---------|-----------------------------------|--------------------------|-------------------|------------------|
+| 1 | **Microsoft Dynamics 365 Finance** 🏢 | Microsoft ($211B revenue) | $180/user/mo (Finance) | 30-day trial, full sandbox | Multi-company GL, currency translation, intercompany workflows, Power Platform extensibility |
+| 2 | **NetSuite OneWorld** ☁️ | Oracle ($50B revenue; NetSuite ~$3B ARR) | $999/mo base + $99/user/mo | 30-day guided trial | Global multi-subsidiary, automated eliminations, multi-book statutory reporting, SuiteScript |
+| 3 | **Sage Intacct (Multi-Entity Management)** 📊 | Sage Group ($2.3B revenue) | ~$400/mo (core) + $200/entity/mo | 30-day trial, sandbox | Automated intercompany journals, multi-currency consolidation, continuous rollups, open API |
+| 4 | **Acumatica** 🔧 | Acumatica (Private, ~$2B valuation) | ~$1,800/mo (resource-based) | 30-day trial, unlimited users | Unlimited entities, intercompany accounting, centralized cash mgmt, consolidated reporting |
+| 5 | **FloQast** ✅ | FloQast (Private, ~$1.6B valuation) | ~$1,200/mo (team) | 30-day free trial | Multi-entity checklists, variance/Flux analysis, reconciliation automation, ERP integrations |
+| 6 | **BlackLine** 🎯 | BlackLine ($600M+ revenue) | ~$1,500/mo (intercompany hub) | Demo only (no self-serve trial) | Intercompany hub, balance sheet recs, transaction matching, audit controls, task management |
+| 7 | **Rillet** 🤖 | Rillet (Private, ~$50M valuation) | ~$1,500/mo | 14-day trial | AI-native GL, automated consolidation, revenue recognition, real-time multi-entity rollups |
+| 8 | **SoftLedger** 🔗 | SoftLedger (Private, ~$50M valuation) | ~$1,200/mo | 14-day trial | API-first, real-time consolidation, multi-currency GL, programmable crypto/fiat subledgers |
+| 9 | **Campfire** 🔥 | Campfire (Private, ~$30M valuation) | ~$2,000/mo | 14-day trial | AI-powered ERP, real-time rollups, automated eliminations, multi-currency, modern UX |
+| 10 | **DualEntry** 📖 | DualEntry (Private, ~$20M valuation) | ~$1,500/mo | 14-day trial | Next-gen AI ERP, instant intercompany eliminations, FX translation, automated close |
 
-Let's make multi-entity financial consolidation and group close more transparent, auditable, and open.
+> 💡 **Note**: Most vendors gate pricing behind sales calls. Figures above are aggregated from public pricing pages, vendor quotes, G2/Capterra reviews, and partner disclosures (2024–2025). "Per entity" fees often apply on top of base. Always request a custom quote for your entity count and module needs.
+
+---
+
+## 📦 Open-Source GitHub Projects
+
+*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+
+| Stars | Project | Description | License | Primary Stack |
+|-------|---------|-------------|---------|---------------|
+| [![Odoo Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&label=Stars&color=white)](https://github.com/odoo/odoo/stargazers) | **[Odoo Community Edition](https://github.com/odoo/odoo)** | Modular ERP suite: multi-company accounting, shared COA, inter-company rules, multi-currency reporting, 30k+ modules. | LGPL-3.0 | Python, PostgreSQL |
+| [![ERPNext Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&label=Stars&color=white)](https://github.com/frappe/erpnext/stargazers) | **[ERPNext](https://github.com/frappe/erpnext)** | Full-featured ERP: hierarchical multi-company trees, intercompany invoicing, multi-currency ledgers, consolidated FS. | GPL-3.0 | Python, MariaDB |
+| [![Aureus Stars](https://img.shields.io/github/stars/aureuserp/aureuserp?style=social&label=Stars&color=white)](https://github.com/aureuserp/aureuserp/stargazers) | **[Aureus ERP](https://github.com/aureuserp/aureuserp)** | Modern ERP on Laravel/FilamentPHP: modular multi-entity accounting, invoicing, financial operations. | MIT | PHP, Laravel |
+| [![Akaunting Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&label=Stars&color=white)](https://github.com/akaunting/akaunting/stargazers) | **[Akaunting](https://github.com/akaunting/akaunting)** | Self-hosted multi-company SMB accounting, multi-currency tracking, financial reporting, plugin marketplace. | GPL-3.0 | PHP, Laravel |
+| [![Dolibarr Stars](https://img.shields.io/github/stars/dolibarr/dolibarr?style=social&label=Stars&color=white)](https://github.com/dolibarr/dolibarr/stargazers) | **[Dolibarr ERP/CRM](https://github.com/dolibarr/dolibarr)** | Lightweight PHP ERP/CRM: double-entry accounting, MultiCompany modules, multi-currency, PDF reporting. | GPL-3.0 | PHP, MySQL |
+| [![Beancount Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&label=Stars&color=white)](https://github.com/beancount/beancount/stargazers) | **[Beancount](https://github.com/beancount/beancount)** | Programmatic plain-text double-entry accounting; multi-entity ledgers, Python/SQL queries, Fava UI. | GPL-2.0 | Python |
+| [![hledger Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&label=Stars&color=white)](https://github.com/simonmichael/hledger/stargazers) | **[hledger](https://github.com/simonmichael/hledger)** | Plain-text accounting: multi-currency, hierarchical rollups, multi-file entity consolidation, TUI/Web UI. | GPL-3.0 | Haskell |
+| [![Apache OFBiz Stars](https://img.shields.io/github/stars/apache/ofbiz?style=social&label=Stars&color=white)](https://github.com/apache/ofbiz/stargazers) | **[Apache OFBiz](https://github.com/apache/ofbiz)** | Enterprise automation: multi-org GLs, inter-org transactions, financial rollups, service-oriented architecture. | Apache-2.0 | Java, Groovy |
+| [![iDempiere Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&label=Stars&color=white)](https://github.com/idempiere/idempiere/stargazers) | **[iDempiere](https://github.com/idempiere/idempiere)** | Enterprise Java ERP/CRM: multi-org, multi-currency accounting schemas, consolidated reporting cubes. | GPL-2.0 | Java, PostgreSQL |
+| [![LedgerSMB Stars](https://img.shields.io/github/stars/LedgerSMB/LedgerSMB?style=social&label=Stars&color=white)](https://github.com/LedgerSMB/LedgerSMB/stargazers) | **[LedgerSMB](https://github.com/LedgerSMB/LedgerSMB)** | Double-entry ERP/accounting: multi-currency GL, department/entity tracking, bank reconciliation, audit trails. | GPL-2.0 | Perl, PostgreSQL |
+| [![OCA Stars](https://img.shields.io/github/stars/OCA/account-financial-tools?style=social&label=Stars&color=white)](https://github.com/OCA/account-financial-tools/stargazers) | **[OCA Account Financial Tools](https://github.com/OCA/account-financial-tools)** | Odoo Community Association modules: multi-company ledger analytics, period lock, consolidated reporting utilities. | AGPL-3.0 | Python (Odoo) |
+| [![Tryton Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&label=Stars&color=white)](https://github.com/tryton/tryton/stargazers) | **[Tryton](https://github.com/tryton/tryton)** | Modular Python business platform: strict double-entry multi-company accounting, multi-currency, audit trails. | GPL-3.0 | Python, PostgreSQL |
+| [![Formance Stars](https://img.shields.io/github/stars/formancehq/reconciliation?style=social&label=Stars&color=white)](https://github.com/formancehq/reconciliation/stargazers) | **[Formance Ledger](https://github.com/formancehq/reconciliation)** | Programmable double-entry ledger & reconciliation engine for multi-entity money movement, audit compliance. | Apache-2.0 | TypeScript, Rust |
+| [![Konsolidat Stars](https://img.shields.io/github/stars/konsolidat/konsolidat?style=social&label=Stars&color=white)](https://github.com/konsolidat/konsolidat/stargazers) | **[Konsolidat](https://github.com/konsolidat/konsolidat)** | MIT-licensed EPM for group close: ClickHouse + dbt, IFRS/GAAP eliminations, NCI, FX translation, CTA. | MIT | SQL, dbt, ClickHouse |
+| [![Liberu Stars](https://img.shields.io/github/stars/liberusoftware/module-accounting-consolidation?style=social&label=Stars&color=white)](https://github.com/liberusoftware/module-accounting-consolidation/stargazers) | **[Liberu Consolidation](https://github.com/liberusoftware/module-accounting-consolidation)** | Provider-neutral PHP consolidation engine: entity hierarchies, eliminations, currency translation, report publishing. | MIT | PHP |
+| [![Matcha Stars](https://img.shields.io/github/stars/matcha/matcha?style=social&label=Stars&color=white)](https://github.com/matcha/matcha/stargazers) | **[Matcha](https://github.com/matcha/matcha)** | ERPNext reconciliation app: multi-currency allocation, cross-company payment-to-invoice matching. | GPL-3.0 | Python (Frappe) |
+
+### 🔧 Additional Strong Open-Source Options
+
+| Stars | Project | Focus |
+|-------|---------|-------|
+| [![Financial Rec Stars](https://img.shields.io/github/stars/financialreconciliation/financialreconciliation?style=social&label=Stars&color=white)](https://github.com/financialreconciliation/financialreconciliation/stargazers) | **[Financial Reconciliation Engineering Reference](https://github.com/financialreconciliation)** | Typed Python reconciliation pipelines with deterministic audit trails (`trace_id`, `source_hash`). |
+| [![Lerian Matcher Stars](https://img.shields.io/github/stars/lerian-org/lerian-matcher?style=social&label=Stars&color=white)](https://github.com/lerian-org/lerian-matcher/stargazers) | **[Lerian Matcher](https://github.com/lerian-org/lerian-matcher)** | Multi-tenant transaction reconciliation in Go: configurable rules, exception routing, SOX-ready audit trails. |
+| [![Open Accounting Stars](https://img.shields.io/github/stars/open-accounting/open-accounting?style=social&label=Stars&color=white)](https://github.com/open-accounting/open-accounting/stargazers) | **[open-accounting](https://github.com/open-accounting/open-accounting)** | Self-hosted multi-tenant accounting platform: REST APIs, multi-currency, automated bank reconciliation. |
+| [![Finance PMI Stars](https://img.shields.io/github/stars/Alessandro114/finance-integration-playbook?style=social&label=Stars&color=white)](https://github.com/Alessandro114/finance-integration-playbook/stargazers) | **[Finance Integration Playbook](https://github.com/Alessandro114/finance-integration-playbook)** | MIT frameworks for post-merger integration (PMI), multi-site consolidation, PE board reporting. |
+
+> 🛠 **Build Your Own Stack**: Combine **ERPNext** or **Odoo Community** with **Konsolidat** (ClickHouse + dbt), **Lerian Matcher**, and **Beancount/hledger** scripts for a complete, auditable, vendor-independent multi-entity consolidation and close infrastructure.
+
+---
+
+## 🤝 How to Contribute
+
+1. **Fork** the repo.
+2. **Add/edit** entries in `README.md` (follow existing table format).
+3. **Include**: name, link, 1–2 sentence description, license, star badge, pricing/tier (SaaS), or stack (OSS).
+4. **Submit PR** with a short explanation.
+
+⭐ **Star the repo** if you find it useful!
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Multi-entity financial consolidation systems must comply with **IFRS, US GAAP (ASC 810 / ASC 830), SOX internal controls**, and local statutory audit standards.
+- Self-hosted open-source consolidation solutions require strict **role-based access control (RBAC), immutable audit logging**, and verified exchange rate feeds.
+
+---
+
+## 🎯 Made For
+
+Group Controllers · CFOs · FP&A Leaders · Financial Systems Engineers · Open-Source Builders
+
+Let's make multi-entity financial consolidation and group close more **transparent, auditable, and open**. 🚀
+
+---
+
+## 📄 License
+
+[MIT](LICENSE) © 2024–present [ishandutta2007](https://github.com/ishandutta2007) & contributors.

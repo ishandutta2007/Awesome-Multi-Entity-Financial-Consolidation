@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Awesome Multi-Entity Financial Consolidation - Curated list of SaaS and Open-Source tools for group close, intercompany eliminations, multi-currency translation, and consolidated reporting">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing line -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0" />
+    </linearGradient>
+    
+    <linearGradient id="flowGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:0" />
+    </linearGradient>
+    
+    <!-- Radial glow -->
+    <radialGradient id="glow1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0" />
+    </radialGradient>
+    
+    <radialGradient id="glow2" cx="80%" cy="70%" r="50%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:0" />
+    </radialGradient>
+    
+    <radialGradient id="glow3" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" style="stop-color:#f472b6;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Particle animation keyframes -->
+    <style><![CDATA[
+      @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0; }
+        10% { opacity: 0.6; }
+        90% { opacity: 0.6; }
+        100% { transform: translateY(-300px) scale(0.5); opacity: 0; }
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; r: 3; }
+        50% { opacity: 0.8; r: 6; }
+      }
+      
+      @keyframes flowLine {
+        0% { stroke-dashoffset: 1200; }
+        100% { stroke-dashoffset: 0; }
+      }
+      
+      @keyframes rotateSlow {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      
+      @keyframes shimmer {
+        0% { transform: translateX(-150%) skewX(-20deg); }
+        100% { transform: translateX(150%) skewX(-20deg); }
+      }
+      
+      @keyframes nodePulse {
+        0%, 100% { r: 4; opacity: 0.5; }
+        50% { r: 8; opacity: 1; }
+      }
+      
+      @keyframes connectionFlow {
+        0% { stroke-dashoffset: 100; opacity: 0; }
+        20% { opacity: 0.8; }
+        80% { opacity: 0.8; }
+        100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      
+      @keyframes fadeInUp {
+        0% { opacity: 0; transform: translateY(20px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.1; }
+        50% { opacity: 0.25; }
+      }
+      
+      .particle {
+        animation: floatUp 15s infinite ease-in;
+      }
+      
+      .particle:nth-child(odd) { animation-duration: 18s; animation-delay: -3s; }
+      .particle:nth-child(3n) { animation-duration: 20s; animation-delay: -6s; }
+      .particle:nth-child(4n) { animation-duration: 16s; animation-delay: -9s; }
+      .particle:nth-child(5n) { animation-duration: 22s; animation-delay: -12s; }
+      
+      .flow-line {
+        stroke-dasharray: 200 400;
+        animation: flowLine 3s linear infinite;
+      }
+      
+      .flow-line-2 {
+        stroke-dasharray: 150 300;
+        animation: flowLine 4s linear infinite reverse;
+      }
+      
+      .glow-orb {
+        animation: glowPulse 4s ease-in-out infinite;
+      }
+      
+      .glow-orb:nth-child(2) { animation-delay: -1.33s; }
+      .glow-orb:nth-child(3) { animation-delay: -2.66s; }
+      
+      .node {
+        animation: nodePulse 2s ease-in-out infinite;
+      }
+      
+      .node:nth-child(odd) { animation-delay: -0.5s; }
+      .node:nth-child(3n) { animation-delay: -1s; }
+      
+      .connection {
+        stroke-dasharray: 50 100;
+        animation: connectionFlow 2.5s ease-in-out infinite;
+      }
+      
+      .connection:nth-child(odd) { animation-delay: -0.8s; }
+      .connection:nth-child(3n) { animation-delay: -1.6s; }
+      
+      .title-text {
+        animation: fadeInUp 1s ease-out 0.2s both;
+      }
+      
+      .subtitle-text {
+        animation: fadeInUp 1s ease-out 0.5s both;
+      }
+      
+      .badge-text {
+        animation: fadeInUp 1s ease-out 0.8s both;
+      }
+      
+      .shimmer-overlay {
+        animation: shimmer 3s ease-in-out infinite;
+      }
+      
+      .rotating-hex {
+        animation: rotateSlow 20s linear infinite;
+        transform-origin: center;
+      }
+      
+      .rotating-square {
+        animation: rotateSlow 15s linear infinite reverse;
+        transform-origin: center;
+      }
+    ]]></style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Ambient glows (background, behind everything) -->
+  <circle class="glow-orb" cx="240" cy="84" r="180" fill="url(#glow1)"/>
+  <circle class="glow-orb" cx="960" cy="196" r="200" fill="url(#glow2)"/>
+  <circle class="glow-orb" cx="600" cy="140" r="250" fill="url(#glow3)"/>
+  
+  <!-- Floating particles (background decoration) -->
+  <g opacity="0.4">
+    <circle class="particle" cx="100" cy="280" r="2" fill="#60a5fa"/>
+    <circle class="particle" cx="200" cy="280" r="1.5" fill="#a78bfa"/>
+    <circle class="particle" cx="300" cy="280" r="2.5" fill="#f472b6"/>
+    <circle class="particle" cx="400" cy="280" r="1.5" fill="#34d399"/>
+    <circle class="particle" cx="500" cy="280" r="2" fill="#60a5fa"/>
+    <circle class="particle" cx="600" cy="280" r="1.5" fill="#a78bfa"/>
+    <circle class="particle" cx="700" cy="280" r="2.5" fill="#f472b6"/>
+    <circle class="particle" cx="800" cy="280" r="1.5" fill="#34d399"/>
+    <circle class="particle" cx="900" cy="280" r="2" fill="#60a5fa"/>
+    <circle class="particle" cx="1000" cy="280" r="1.5" fill="#a78bfa"/>
+    <circle class="particle" cx="1100" cy="280" r="2.5" fill="#f472b6"/>
+    <circle class="particle" cx="150" cy="280" r="1.5" fill="#34d399"/>
+    <circle class="particle" cx="250" cy="280" r="2" fill="#60a5fa"/>
+    <circle class="particle" cx="350" cy="280" r="1.5" fill="#a78bfa"/>
+    <circle class="particle" cx="450" cy="280" r="2.5" fill="#f472b6"/>
+    <circle class="particle" cx="550" cy="280" r="1.5" fill="#34d399"/>
+    <circle class="particle" cx="650" cy="280" r="2" fill="#60a5fa"/>
+    <circle class="particle" cx="750" cy="280" r="1.5" fill="#a78bfa"/>
+    <circle class="particle" cx="850" cy="280" r="2.5" fill="#f472b6"/>
+    <circle class="particle" cx="950" cy="280" r="1.5" fill="#34d399"/>
+    <circle class="particle" cx="1050" cy="280" r="2" fill="#60a5fa"/>
+    <circle class="particle" cx="1150" cy="280" r="1.5" fill="#a78bfa"/>
+  </g>
+  
+  <!-- Animated network/graph visualization (mid-ground) -->
+  <g opacity="0.25">
+    <!-- Nodes -->
+    <circle class="node" cx="200" cy="140" r="4" fill="#60a5fa"/>
+    <circle class="node" cx="350" cy="80" r="4" fill="#a78bfa"/>
+    <circle class="node" cx="350" cy="200" r="4" fill="#f472b6"/>
+    <circle class="node" cx="500" cy="140" r="4" fill="#34d399"/>
+    <circle class="node" cx="650" cy="80" r="4" fill="#60a5fa"/>
+    <circle class="node" cx="650" cy="200" r="4" fill="#a78bfa"/>
+    <circle class="node" cx="800" cy="140" r="4" fill="#f472b6"/>
+    <circle class="node" cx="950" cy="80" r="4" fill="#34d399"/>
+    <circle class="node" cx="950" cy="200" r="4" fill="#60a5fa"/>
+    <circle class="node" cx="1100" cy="140" r="4" fill="#a78bfa"/>
+    
+    <!-- Connections -->
+    <line class="connection" x1="200" y1="140" x2="350" y2="80" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="200" y1="140" x2="350" y2="200" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="350" y1="80" x2="500" y2="140" stroke="#f472b6" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="350" y1="200" x2="500" y2="140" stroke="#34d399" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="500" y1="140" x2="650" y2="80" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="500" y1="140" x2="650" y2="200" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="650" y1="80" x2="800" y2="140" stroke="#f472b6" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="650" y1="200" x2="800" y2="140" stroke="#34d399" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="800" y1="140" x2="950" y2="80" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="800" y1="140" x2="950" y2="200" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="950" y1="80" x2="1100" y2="140" stroke="#f472b6" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="connection" x1="950" y1="200" x2="1100" y2="140" stroke="#34d399" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Flowing lines (mid-ground) -->
+  <g opacity="0.3">
+    <path class="flow-line" d="M0,60 Q300,20 600,60 Q900,100 1200,60" fill="none" stroke="url(#flowGradient)" stroke-width="2" stroke-linecap="round"/>
+    <path class="flow-line-2" d="M0,220 Q300,260 600,220 Q900,180 1200,220" fill="none" stroke="url(#flowGradient2)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Rotating geometric shapes (mid-ground decoration) -->
+  <g opacity="0.1" transform="translate(150, 140)">
+    <polygon class="rotating-hex" points="0,-40 34.6,-20 34.6,20 0,40 -34.6,20 -34.6,-20" fill="none" stroke="#60a5fa" stroke-width="1.5"/>
+  </g>
+  
+  <g opacity="0.08" transform="translate(1050, 140)">
+    <rect class="rotating-square" x="-30" y="-30" width="60" height="60" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+  </g>
+  
+  <g opacity="0.06" transform="translate(600, 140)">
+    <polygon class="rotating-hex" points="0,-30 26,-15 26,15 0,30 -26,15 -26,-15" fill="none" stroke="#f472b6" stroke-width="1"/>
+  </g>
+  
+  <!-- Foreground content - Title and Subtitle (HIGHEST Z-INDEX) -->
+  <g>
+    <!-- Title -->
+    <text class="title-text" x="600" y="115" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.02em" fill="url(#titleGradient)">
+      Awesome Multi-Entity Financial Consolidation
+    </text>
+    
+    <!-- Subtitle -->
+    <text class="subtitle-text" x="600" y="160" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)">
+      Curated SaaS &amp; Open-Source Tools for Group Close, Intercompany Eliminations, Multi-Currency FX/CTA &amp; Consolidated Reporting
+    </text>
+    
+    <!-- Badge row -->
+    <g class="badge-text" transform="translate(600, 205)">
+      <!-- Badge 1 -->
+      <rect x="-280" y="-14" rx="12" width="100" height="28" fill="rgba(96, 165, 250, 0.15)" stroke="#60a5fa" stroke-width="1"/>
+      <text x="-230" y="2" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#60a5fa">10+ SaaS</text>
+      
+      <!-- Badge 2 -->
+      <rect x="-170" y="-14" rx="12" width="100" height="28" fill="rgba(167, 139, 250, 0.15)" stroke="#a78bfa" stroke-width="1"/>
+      <text x="-120" y="2" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#a78bfa">20+ OSS</text>
+      
+      <!-- Badge 3 -->
+      <rect x="-60" y="-14" rx="12" width="130" height="28" fill="rgba(244, 114, 182, 0.15)" stroke="#f472b6" stroke-width="1"/>
+      <text x="5" y="2" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#f472b6">IFRS/US GAAP</text>
+      
+      <!-- Badge 4 -->
+      <rect x="70" y="-14" rx="12" width="110" height="28" fill="rgba(52, 211, 153, 0.15)" stroke="#34d399" stroke-width="1"/>
+      <text x="125" y="2" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#34d399">Community</text>
+      
+      <!-- Badge 5 -->
+      <rect x="190" y="-14" rx="12" width="100" height="28" fill="rgba(251, 191, 36, 0.15)" stroke="#fbbf24" stroke-width="1"/>
+      <text x="240" y="2" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#fbbf24">PRs Welcome</text>
+    </g>
+  </g>
+  
+  <!-- Subtle shimmer overlay on title (top-most) -->
+  <text class="shimmer-overlay" x="600" y="115" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.02em" fill="rgba(255,255,255,0.08)">
+    Awesome Multi-Entity Financial Consolidation
+  </text>
+</svg>
