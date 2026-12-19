@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&color=34d399" alt="License" />
   <img src="https://img.shields.io/badge/PRs-Welcome-f472b6?style=flat-square" alt="PRs Welcome" />
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&color=a78bfa" alt="Last Commit" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ## 📊 Sector Overview & Market Dynamics
@@ -101,6 +102,25 @@ The **multi-entity financial consolidation market** is estimated at **$8–12B a
 Group Controllers · CFOs · FP&A Leaders · Financial Systems Engineers · Open-Source Builders
 
 Let's make multi-entity financial consolidation and group close more **transparent, auditable, and open**. 🚀
+
+---
+
+## 🌟 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation&type=Date&theme=dark)](https://star-history.com/#ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation&Date)
+
+---
+
+## 🙏 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to create your own customized version
+- 📢 **Sharing** with colleagues and peers in finance/engineering
+- ☕ **Buying a coffee** / sponsoring via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support helps maintain and expand this resource for the multi-entity financial consolidation community. Thank you! 🙌
 
 ---
 
