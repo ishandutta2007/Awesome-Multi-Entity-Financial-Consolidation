@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&logo=github&color=fbbf24" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&logo=github&color=fbbf24" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&logo=github&color=60a5fa" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Multi-Entity-Financial-Consolidation?style=flat-square&color=34d399" alt="License" />
   <img src="https://img.shields.io/badge/PRs-Welcome-f472b6?style=flat-square" alt="PRs Welcome" />
@@ -44,9 +44,9 @@ The **multi-entity financial consolidation market** is estimated at **$8–12B a
 
 ## 📦 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Stars | Project | Description | License | Primary Stack |
+| GitHub_Stars | Project | Description | License | Primary Stack |
 |-------|---------|-------------|---------|---------------|
 | [![Odoo Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&label=Stars&color=white)](https://github.com/odoo/odoo/stargazers) | **[Odoo Community Edition](https://github.com/odoo/odoo)** | Modular ERP suite: multi-company accounting, shared COA, inter-company rules, multi-currency reporting, 30k+ modules. | LGPL-3.0 | Python, PostgreSQL |
 | [![ERPNext Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&label=Stars&color=white)](https://github.com/frappe/erpnext/stargazers) | **[ERPNext](https://github.com/frappe/erpnext)** | Full-featured ERP: hierarchical multi-company trees, intercompany invoicing, multi-currency ledgers, consolidated FS. | GPL-3.0 | Python, MariaDB |
@@ -67,7 +67,7 @@ The **multi-entity financial consolidation market** is estimated at **$8–12B a
 
 ### 🔧 Additional Strong Open-Source Options
 
-| Stars | Project | Focus |
+| GitHub_Stars | Project | Focus |
 |-------|---------|-------|
 | [![Financial Rec Stars](https://img.shields.io/github/stars/financialreconciliation/financialreconciliation?style=social&label=Stars&color=white)](https://github.com/financialreconciliation/financialreconciliation/stargazers) | **[Financial Reconciliation Engineering Reference](https://github.com/financialreconciliation)** | Typed Python reconciliation pipelines with deterministic audit trails (`trace_id`, `source_hash`). |
 | [![Lerian Matcher Stars](https://img.shields.io/github/stars/lerian-org/lerian-matcher?style=social&label=Stars&color=white)](https://github.com/lerian-org/lerian-matcher/stargazers) | **[Lerian Matcher](https://github.com/lerian-org/lerian-matcher)** | Multi-tenant transaction reconciliation in Go: configurable rules, exception routing, SOX-ready audit trails. |
@@ -82,7 +82,7 @@ The **multi-entity financial consolidation market** is estimated at **$8–12B a
 
 1. **Fork** the repo.
 2. **Add/edit** entries in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, license, star badge, pricing/tier (SaaS), or stack (OSS).
+3. **Include**: name, link, 1–2 sentence description, license, Stars_Badge, pricing/tier (SaaS), or stack (OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
